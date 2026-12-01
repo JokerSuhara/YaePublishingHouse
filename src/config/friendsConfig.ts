@@ -60,7 +60,8 @@ export const friendsConfig: FriendLink[] = [
 	},
 	{
 		title: "CopperKoi's Blog",
-		imgurl:"https://copperkoi.cn/avatar.jpg",
+		// 对方站点设置了 Cross-Origin-Resource-Policy: same-origin，禁止外站直接引用，改为本地托管
+		imgurl: "/assets/images/friends/copperkoi.webp",
 		desc: "",
 		siteurl: "https://copperkoi.cn/",
 		tags: ["Blog"],
