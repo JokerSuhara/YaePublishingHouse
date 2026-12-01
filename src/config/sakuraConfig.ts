@@ -5,7 +5,7 @@ export const sakuraConfig: SakuraConfig = {
 	enable: true,
 
 	// 樱花数量
-	sakuraNum: 15,
+	sakuraNum: 5,
 
 	// 樱花越界限制次数，-1为无限循环
 	limitTimes: -1,

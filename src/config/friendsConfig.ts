@@ -33,8 +33,7 @@ export const friendsConfig: FriendLink[] = [
 	},
 	{
 		title: "AkibaSo",
-		imgurl:
-			"https://2890.ltd/wp-content/uploads/2024/11/1731209895-Icon1-1.png",
+		imgurl:"https://2890.ltd/wp-content/uploads/2024/11/1731209895-Icon1-1.png",
 		desc: "念念不忘，必有回响",
 		siteurl: "https://2890.ltd",
 		tags: ["Blog"],
@@ -43,8 +42,7 @@ export const friendsConfig: FriendLink[] = [
 	},
 	{
 		title: "s1eepy的基地",
-		imgurl:
-			"https://yae-img.top/file/1778930482605_bacf3b3a1bd4334b0bd455893674bd07.webp",
+		imgurl: "/assets/images/friends/s1eepy.jpg",
 		desc: "",
 		siteurl: "http://s1eepy.xyz/",
 		tags: ["Blog"],
@@ -53,9 +51,18 @@ export const friendsConfig: FriendLink[] = [
 	},
 	{
 		title: "Drawrain's Blog",
-		imgurl: "https://drawrain.me/_astro/avata.C6Wxqmbc_239Pcl.webp",
+		imgurl: "https://drawrain.me/_astro/avata.XggHN2Mv_8pMgb.webp",
 		desc: "",
 		siteurl: "https://drawrain.me/",
+		tags: ["Blog"],
+		weight: 10, // 权重，数字越大排序越靠前
+		enabled: true, // 是否启用
+	},
+	{
+		title: "CopperKoi's Blog",
+		imgurl:"https://copperkoi.cn/avatar.jpg",
+		desc: "",
+		siteurl: "https://copperkoi.cn/",
 		tags: ["Blog"],
 		weight: 10, // 权重，数字越大排序越靠前
 		enabled: true, // 是否启用
